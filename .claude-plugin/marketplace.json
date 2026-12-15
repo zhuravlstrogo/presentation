@@ -1,0 +1,14 @@
+{
+  "name": "corporate-tools",
+  "owner": {
+    "name": "Corporate tools"
+  },
+  "plugins": [
+    {
+      "name": "deckforge",
+      "source": "./",
+      "description": "Корпоративные презентации в фирменном стиле по DESIGN.md (PPTX, PDF, HTML)."
+    }
+  ],
+  "description": "Внутренние инструменты компании для Claude Code"
+}

@@ -1,0 +1,8 @@
+.env
+**/.history/
+**/preview/
+__pycache__/
+*.tmp
+.cache/
+check_api.py
+.DS_Store

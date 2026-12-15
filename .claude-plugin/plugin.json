@@ -1,0 +1,7 @@
+{
+  "name": "deckforge",
+  "version": "1.0.0",
+  "description": "Корпоративные презентации (PPTX, PDF, HTML) в фирменном стиле по DESIGN.md. Скилл для Claude Code, только Python 3.8+ без зависимостей.",
+  "author": { "name": "Corporate tools" },
+  "keywords": ["presentation", "pptx", "slides", "design-md", "powerpoint"]
+}
