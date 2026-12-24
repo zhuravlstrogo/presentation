@@ -1,5 +1,0 @@
-{"stage": "brief#1", "model": "anthropic/claude-sonnet-5-5", "sec": 14.2, "prompt": 3375, "completion": 1666, "finish": "stop"}
-{"stage": "facts#1", "model": "anthropic/claude-sonnet-5-5", "sec": 147.3, "prompt": 24130, "completion": 26372, "finish": "stop"}
-{"stage": "facts-repair#1", "model": "anthropic/claude-sonnet-5-5", "sec": 63.3, "prompt": 25252, "completion": 8000, "finish": "length"}
-{"stage": "storyline#1", "model": "anthropic/claude-sonnet-5-5", "sec": 24.3, "prompt": 9248, "completion": 3177, "finish": "stop"}
-{"stage": "outline#1", "model": "anthropic/claude-sonnet-5-5", "sec": 72.8, "prompt": 12487, "completion": 10692, "finish": "stop"}

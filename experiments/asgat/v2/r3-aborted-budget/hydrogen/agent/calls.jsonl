@@ -1,1 +1,0 @@
-{"ts": "2026-12-24T02:03:25", "stage": "agent#1", "model": "gemini/gemini-4-hydrogen", "api": "chat", "status": 422, "error": "{\"error\": {\"message\": \"Budget has been exceeded! <скрыто>, Max budget: 100.0\", \"type\": \"budget_exceeded\", \"param\": null, \"code\": \"422\"}}", "seconds": 0.5}
