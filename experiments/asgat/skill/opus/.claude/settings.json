@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python *deck.py *)",
-      "Bash(py -3 *deck.py *)",
-      "Bash(python3 *deck.py *)"
-    ]
-  }
-}
