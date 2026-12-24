@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-6.1-sol",
+  "review_model": "openai/gpt-6.1-sol",
+  "slides": 10,
+  "facts": 121,
+  "facts_rejected": 0,
+  "important_facts": 73,
+  "important_used": 47,
+  "numbers_on_slides": 55,
+  "numbers_unsupported": 0,
+  "artifacts": 0,
+  "words_per_slide_median": 62,
+  "words_per_slide_max": 66,
+  "lint": [],
+  "outline_code_errors": [],
+  "unresolved": {},
+  "usage": {
+    "calls": 30,
+    "prompt": 200227,
+    "completion": 199265,
+    "seconds": 4104.238277435303
+  },
+  "wall_seconds": 2684
+}

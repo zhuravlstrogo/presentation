@@ -1,0 +1,13 @@
+[15:12:37] 1 карта фактов
+Traceback (most recent call last):
+  File "/home/ubuntu/presentation/skills/presentation/scripts/deckgen.py", line 540, in <module>
+    main()
+  File "/home/ubuntu/presentation/skills/presentation/scripts/deckgen.py", line 536, in main
+    a.fn(a)
+  File "/home/ubuntu/presentation/skills/presentation/scripts/deckgen.py", line 522, in <lambda>
+    r.set_defaults(fn=lambda a: Run(a).run())
+  File "/home/ubuntu/presentation/skills/presentation/scripts/deckgen.py", line 441, in run
+    f = self.facts(b)
+  File "/home/ubuntu/presentation/skills/presentation/scripts/deckgen.py", line 168, in facts
+    facts = doc.get("facts", [])
+AttributeError: 'NoneType' object has no attribute 'get'

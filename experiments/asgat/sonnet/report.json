@@ -1,0 +1,26 @@
+{
+  "model": "anthropic/claude-sonnet-5-5",
+  "review_model": "anthropic/claude-sonnet-5-5",
+  "slides": 10,
+  "facts": 150,
+  "facts_rejected": 0,
+  "important_facts": 73,
+  "important_used": 57,
+  "numbers_on_slides": 79,
+  "numbers_unsupported": 0,
+  "artifacts": 0,
+  "words_per_slide_median": 65,
+  "words_per_slide_max": 73,
+  "lint": [
+    "info 0: Больше 8 слайдов — добавьте повестку (agenda)"
+  ],
+  "outline_code_errors": [],
+  "unresolved": {},
+  "usage": {
+    "calls": 7,
+    "prompt": 73431,
+    "completion": 17946,
+    "seconds": 130.61382722854614
+  },
+  "wall_seconds": 78
+}

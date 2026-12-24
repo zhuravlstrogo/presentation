@@ -1,0 +1,15 @@
+{
+ "round": "1",
+ "model": "openai/gpt-6.1-sol",
+ "kept": [],
+ "dropped": [],
+ "errors": [
+  "content: GatewayError: [review_content#1] openai/gpt-6.1-sol: HTTP 400: {\"error\": {\"message\": \"litellm.BadRequestError: litellm.ContentPolicyViolationError: ContentPolicyViolationError: OpenAIException - Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting\\nmodel=openai/gpt-6.1-sol. content_policy_fallback=None. fallbacks=None.\\n\\nSet 'content_policy_fallback' - https://docs.litellm.ai/docs/routing#fallbacks\\n\\nLiteLLM: model group 'openai/gpt-6.1-sol' failed with the error above. No fallback was attempted.\", \"type\": \"invali"
+ ],
+ "raw": {
+  "visual": "{\"issues\": []}",
+  "content": ""
+ },
+ "cost": 0.0399,
+ "seconds": 359.5
+}

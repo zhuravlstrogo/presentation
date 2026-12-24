@@ -1,0 +1,26 @@
+{
+  "model": "anthropic/claude-opus-5-5",
+  "review_model": "anthropic/claude-opus-5-5",
+  "slides": 10,
+  "facts": 131,
+  "facts_rejected": 0,
+  "important_facts": 49,
+  "important_used": 47,
+  "numbers_on_slides": 111,
+  "numbers_unsupported": 0,
+  "artifacts": 0,
+  "words_per_slide_median": 68,
+  "words_per_slide_max": 86,
+  "lint": [
+    "info 0: Больше 8 слайдов — добавьте повестку (agenda)"
+  ],
+  "outline_code_errors": [],
+  "unresolved": {},
+  "usage": {
+    "calls": 30,
+    "prompt": 252166,
+    "completion": 94962,
+    "seconds": 899.2735185623169
+  },
+  "wall_seconds": 746
+}

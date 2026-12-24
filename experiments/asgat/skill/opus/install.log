@@ -1,0 +1,15 @@
+Установлено: /home/ubuntu/presentation/experiments/asgat/skill/opus/.claude/skills/presentation
+Разрешения добавлены в /home/ubuntu/presentation/experiments/asgat/skill/opus/.claude/settings.json
+Python 3.10.12 — OK
+LibreOffice (PPTX → PDF → PNG, основной рендер): /home/ubuntu/tools/libreoffice/soffice · LibreOffice 25.8.7.3 30742500f2d3eb4366ac312fa33d3dcabdb3eba5
+PyMuPDF (PDF → PNG): в этом Python нет, но есть в /home/ubuntu/tools/venv/bin/python — рендер пойдёт через него
+Pillow (контакт-лист): в этом Python нет, но есть в /home/ubuntu/tools/venv/bin/python
+Браузер для HTML/PDF-запасного пути: /home/ubuntu/tools/chrome/chrome-headless-shell
+PowerPoint (COM): только Windows
+Шрифты: Arial да, Liberation Sans да, Calibri да, Carlito да, Segoe UI нет  (нужен Arial или Liberation Sans, иначе PDF подменит шрифт)
+Рендер для проверки: PPTX через LibreOffice — всё готово
+Папки дизайнов: /home/ubuntu/presentation/experiments/asgat/skill/opus/.claude/skills/presentation/designs
+Дизайны: corporate, corporate-dark
+PyYAML: есть (необязательно)
+
+Готово. Перезапустите Claude Code (VS Code: Developer: Reload Window) и попросите: «Сделай презентацию …».

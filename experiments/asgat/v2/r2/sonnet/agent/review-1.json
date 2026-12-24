@@ -1,0 +1,27 @@
+{
+ "round": "1",
+ "model": "openai/gpt-6.1-sol",
+ "kept": [],
+ "dropped": [
+  {
+   "slide": 0,
+   "class": "inconsistent",
+   "severity": "minor",
+   "element": "",
+   "description": "Диапазоны оформлены неодинаково: на слайде 8 видно «45-50 долларов», на слайде 9 — «2032-2033 годам», тогда как на слайдах 4–6 используется тире: «82–88%», «40–50 км».",
+   "fix": "Заменить дефисы внутри диапазонов на слайдах 8 и 9 на короткое тире: «45–50» и «2032–2033».",
+   "quote": "",
+   "reviewer": "visual",
+   "reason": "severity minor"
+  }
+ ],
+ "errors": [
+  "content: GatewayError: [review_content#1] openai/gpt-6.1-sol: HTTP 400: {\"error\": {\"message\": \"litellm.BadRequestError: litellm.ContentPolicyViolationError: ContentPolicyViolationError: OpenAIException - Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting\\nmodel=openai/gpt-6.1-sol. content_policy_fallback=None. fallbacks=None.\\n\\nSet 'content_policy_fallback' - https://docs.litellm.ai/docs/routing#fallbacks\\n\\nLiteLLM: model group 'openai/gpt-6.1-sol' failed with the error above. No fallback was attempted.\", \"type\": \"invali"
+ ],
+ "raw": {
+  "visual": "{\"issues\":[{\"slide\":0,\"severity\":\"minor\",\"kind\":\"inconsistent\",\"description\":\"Диапазоны оформлены неодинаково: на слайде 8 видно «45-50 долларов», на слайде 9 — «2032-2033 годам», тогда как на слайдах 4–6 используется тире: «82–88%», «40–50 км».\",\"suggested_fix\":\"Заменить дефисы внутри диапазонов на слайдах 8 и 9 на короткое тире: «45–50» и «2032–2033».\"}]}",
+  "content": ""
+ },
+ "cost": 0.0494,
+ "seconds": 330.3
+}
