@@ -7,3 +7,5 @@ __pycache__/
 check_api.py
 .DS_Store
 experiments/
+experiments/
+presentations/
